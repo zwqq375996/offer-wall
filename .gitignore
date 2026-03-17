@@ -1,0 +1,34 @@
+# 原始数据文件（含敏感信息，不上传）
+ayet.txt
+adscend.txt
+adscend copy.txt
+torox_update.txt
+torox_offer.txt
+long_text_*.txt
+
+# 分析脚本和临时文件
+analyze_torox_types.py
+rebuild_with_torox.py
+build_standalone.py
+check_cpe.py
+check_torox.py
+deploy_to_oss.py
+build_out.txt
+tmp_check.txt
+icon_check.txt
+
+# 分析报告
+*.csv
+*.pdf
+viz_data.json
+offer-platform-analysis.md
+
+# IDE / 工具
+.vscode/
+.claude/
+
+# 其他文档
+Otta*.md
+裂变*.md
+积分墙平台汇总.md
+裂变玩法_PRD.md

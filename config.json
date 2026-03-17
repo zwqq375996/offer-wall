@@ -1,0 +1,38 @@
+{
+  "_comment": "国家白名单配置。allowed_countries 填写 ISO 3166-1 alpha-2 国家代码（大写），如 US、GB、CN。offer 的 countries 字段与此列表取交集，交集非空才显示。留空数组 [] 表示不过滤，显示全部。",
+  "allowed_countries": ["MY","TH","SG"],
+
+  "_comment_tracking": "各平台 tracking_url 里的占位符替换配置。生成数据时会自动将 tracking_url 中的占位符替换为此处填写的值。留空字符串表示保留原始占位符不替换。",
+  "tracking_placeholders": {
+    "_comment_ayet": "Ayet: {external_identifier} 替换为你的用户标识符",
+    "ayet_external_identifier": "103222576",
+
+    "_comment_torox": "Torox: [USER_ID] 替换为你的用户ID，[tag] 替换为自定义标签",
+    "torox_user_id": "103222576",
+    "torox_tag": "inapp",
+
+    "_comment_pubscale": "PubScale: {your_user_id} 替换为用户ID，{gaid_for_android} 替换为安卓广告ID，{idfa_for_ios} 替换为iOS广告ID",
+    "pubscale_user_id": "103222576",
+    "pubscale_gaid": "41ba622a-8e01-444b-b899-b8fcda974617",
+    "pubscale_idfa": "",
+
+    "_comment_adscend": "Adscend: click_url 本身无占位符，需追加 sub1/sub2/sub3/sub4 参数。sub1 用于用户识别（必填），sub2/sub3/sub4 为可选自定义值，会在 postback 中原样返回。留空则不追加该参数。",
+    "adscend_sub1": "103222576",
+    "adscend_sub2": "",
+    "adscend_sub3": "",
+    "adscend_sub4": ""
+  },
+
+  "_comment2": "以下为参考：常用国家代码",
+  "country_reference": {
+    "US": "美国", "GB": "英国", "CA": "加拿大", "AU": "澳大利亚",
+    "DE": "德国", "FR": "法国", "JP": "日本", "KR": "韩国",
+    "SG": "新加坡", "IN": "印度", "BR": "巴西", "MX": "墨西哥",
+    "IT": "意大利", "ES": "西班牙", "NL": "荷兰", "SE": "瑞典",
+    "NO": "挪威", "DK": "丹麦", "FI": "芬兰", "PL": "波兰",
+    "RU": "俄罗斯", "TR": "土耳其", "SA": "沙特阿拉伯", "AE": "阿联酋",
+    "TH": "泰国", "ID": "印度尼西亚", "MY": "马来西亚", "PH": "菲律宾",
+    "VN": "越南", "TW": "台湾", "HK": "香港", "ZA": "南非",
+    "NG": "尼日利亚", "EG": "埃及", "AR": "阿根廷", "CL": "智利"
+  }
+}
